@@ -1,0 +1,21 @@
+{
+  "mae": 5643600.35,
+  "r2": 0.9817,
+  "train_samples": 2904,
+  "test_samples": 727,
+  "operadores": [
+    "Am\u00e9rica M\u00f3vil Per\u00fa S.A.C.",
+    "BellSouth Per\u00fa S.A.",
+    "Entel Per\u00fa S.A.",
+    "Guinea Mobile S.A.C.",
+    "Incacel Movil S.A.",
+    "Telef\u00f3nica del Per\u00fa S.A.A.",
+    "Viettel Per\u00fa S.A.C."
+  ],
+  "tipos_trafico": [
+    "Tr\u00e1fico Entrante LDI",
+    "Tr\u00e1fico Entrante LDN",
+    "Tr\u00e1fico Entrante Local Fijo-M\u00f3vil",
+    "Tr\u00e1fico Entrante Local M\u00f3vil-M\u00f3vil"
+  ]
+}
